@@ -2,5 +2,6 @@
 - Aryan Govil
 - 260121004
 - This prediction model uses xgboost along with a feature table set extracted from the train data and a encoder for some features.
+- along with the xgboost its performance was combined with a vectorized encoder on the moves san to improve performance and inherit features from it
 - The submission.csv file contains the best out of the submissions made on kaggle.
 
